@@ -2,6 +2,8 @@
 
 **Module Federation Host** - loads remote micro-frontends at runtime.
 
+Built with **TypeScript** for type safety.
+
 ## 🚀 Quick Start
 
 ```bash

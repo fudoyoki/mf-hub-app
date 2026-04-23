@@ -10,6 +10,7 @@ function HomePage() {
       <h1>🏠 Hub App - Home</h1>
       <p>This is the <strong>Hub Application</strong> (running on port 3000).</p>
       <p>It can load remote micro-frontends using Webpack Module Federation.</p>
+      <p><strong>TypeScript enabled!</strong></p>
       <Link to="/remote">
         <button>Load Remote App →</button>
       </Link>
